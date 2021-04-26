@@ -1,4 +1,4 @@
-Welcome to the deno wiki!
+Welcome to the Deno wiki!
 
 See https://deno.land/manual for documentation.
 
