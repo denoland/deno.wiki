@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/1080190/224879211-018867b4-bdf9-4e67-b0fc-9139b45285d0.png)
+<img src="https://deno.land/logo.svg" height="200">
 
 ## The easiest, most secure JavaScript runtime.
 
