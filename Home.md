@@ -23,7 +23,7 @@ There are a lot of people using Deno or contributing to the Deno project.
 - [Deno News](https://deno.news) - Our monthly-ish newsletter, chocked full of Deno updates and resources from the community.
 
 # Products
-- [Deno Deploy](https://deno.com/deploy) — Next generation version of web hosting. Give it a shot and let us know what you think. Also you can deploy arbitrary JavaScript. Doesn't have to be Deno! [Read more about what makes Deploy incredibly fast](https://deno.com/blog/anatomy-of-a-cloud).
+- [Deno Deploy](https://deno.com/deploy) — Next generation version of web hosting. Give it a shot and let us know what you think. Also you can deploy arbitrary JavaScript. Doesn't have to be Deno! [Read more about what makes Deploy incredibly fast](https://deno.com/blog/anatomy-isolate-cloud).
 - [Fresh](https://fresh.deno.dev) — The next gen web framework that embraces simplicity, speed, and performance. No build step, zero config. [Read our announcement post here](https://deno.com/blog/fresh-is-stable).
 
 # Contributing
