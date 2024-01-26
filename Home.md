@@ -29,4 +29,4 @@ There are a lot of people using Deno or contributing to the Deno project.
 # Contributing
 We appreciate your help!
 
-To contribute, please read our [contributing instructions](https://deno.land/manual/contributing).
+To contribute, please read our [contributing instructions](https://docs.deno.com/runtime/manual/references/contributing).
